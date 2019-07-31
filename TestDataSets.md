@@ -50,7 +50,7 @@ FFPETissueSections_Kidney_4i_20plex
 Multiplexed data set, FFPE tissue sections of a murine kidney
 
 <u>Description:</u>  
-Three murine glomeruli acquire at 40x magnification stained for 20 markers using 4i. (manuscript in preparation). The multiplexing panel has been selected to visualize the different cell types, functional structures and surrounding tissue of the glomeruli, such proximal and distal tubes and capillaries.
+Three murine glomeruli acquired at 40x magnification stained for 20 markers using 4i. (manuscript in preparation). The multiplexing panel has been selected to visualize the different cell types, functional structures and surrounding tissue of the glomeruli, such proximal and distal tubes and capillaries.
 
 <u>Reference:</u>  
 Manuscript in preparation
