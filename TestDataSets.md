@@ -22,3 +22,37 @@ The sites, channels and individual z-planes can be visualized via TissueMAPs usi
 
 <u>Reference:</u>  
 > Serra, D., Mayr, U., Boni, A., Lukonin, I., Rempfler, M., Meylan, L. C., ... & Waldt, A. (2019). Self-organization and symmetry breaking in intestinal organoid development. Nature, 569(7754), 66.
+
+---
+
+### Tissue Culture Population
+
+<u>Experiment Name:</u>  
+TissueCulturePopulations_4i_40plex
+
+<u>Type:</u>  
+Multiplexed data set, populations of tissue culture cells in multiwell plate
+
+<u>Description:</u>  
+Populations of HeLa cells cultured in a 384-well plate and stained for 40 markers using 4i. Each well represents a different experimental condition including, vehicle treateed, various small molecule perturbations, as well as growth factor starvation (GFS), Epidermal Growth Factor (EGF) stimulation and GFS followed by EGF stimulation (Gut et al., Science, 2018).
+
+<u>Reference:</u>  
+> Multiplexed Protein Maps link subcellular organization to cellular states, Science, doi: 10.1126/science.aar7042.
+
+---
+
+### FFPE Tissue Sections
+
+<u>Experiment Name:</u>  
+FFPETissueSections_Kidney_4i_20plex
+
+<u>Type:</u>  
+Multiplexed data set, FFPE tissue sections of a murine kidney
+
+<u>Description:</u>  
+Three murine glomeruli acquire at 40x magnification stained for 20 markers using 4i. (manuscript in preparation). The multiplexing panel has been selected to visualize the different cell types, functional structures and surrounding tissue of the glomeruli, such proximal and distal tubes and capillaries.
+
+<u>Reference:</u>  
+Manuscript in preparation
+
+
