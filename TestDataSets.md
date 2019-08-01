@@ -5,6 +5,23 @@ For each experiment please mention:
 * A brief description of the experiment, including references in the literature (if published)
 * Any screenshot that you may find significant and telling about it.
 
+
+---
+
+### Cancer Cell Biopsies Profiled with a Library of Clinically Approved Drugs
+
+<u>Experiment Name:</u>  
+Tumor-cells_dataset
+
+<u>Type:</u>  
+Multiplexed 2D dataset
+
+<u>Description:</u>  
+Large-scale imaging of patient-derived tumor cells exposed to different anticancer drug categories. Cells were subjected to multiplexed immunofluorescence imaging using 4i technology to probe cell subtype-specific changes of cancer signaling pathways at single cell resolution. TissueMAPS interactive viewing map allows for visualization of emergent phenotypes: i.e. taxane-based drug targeting tubulin stabilizes the microtubule polymers and inhibits spindle function (channel: tubulin; column 3, rows 10-12). Nuclei were segmented using DAPI signal, while cells were segmented based on Alexa Fluor (TM) 647 NHS Ester, Succinimidyl Ester (Succs). Colum 16 includes reference cancer cells.
+
+<u>Reference:</u>  
+> Gut, G., Herrmann, M.D., Pelkmans, L. (2018). Multiplexed protein maps link subcellular organization to cellular states. Science, 361(6401).
+
 ---
 
 ### Intestinal Organoids Development From Single Cells
